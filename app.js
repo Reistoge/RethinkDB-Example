@@ -1,9 +1,11 @@
 import r from "rethinkdb";
+import { getUserInput } from "./userInput";
 //import input, { getUserInput } from "./userInput.js";
 
 async function main() {
   const conn = await r.connect({ host: "localhost", port: 28015 });
   const TIME = 100000;
+  const a = getUserInput();
   // Drop and create DB every time
   try {
     await r.dbDrop("testdb").run(conn);

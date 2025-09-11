@@ -12,7 +12,7 @@ npm install
 ```
 ## Running the example
 
-## Run first rethinkdb image with dockerfile
+### First run rethinkdb image with dockerfile
 Install the latest RethinkDB image from [Docker Hub](https://hub.docker.com/_/rethinkdb/).
 
 run the container with:
@@ -27,3 +27,11 @@ In another terminal run:
 node app.js
 ```
 You should see the output of the database operations in the terminal.
+
+## finally add the data to see the changefeed in action
+In another terminal run:
+```bash
+node add.js
+```
+
+[Changefeeds in RethinkDb](https://rethinkdb.com/docs/changefeeds/javascript/)
